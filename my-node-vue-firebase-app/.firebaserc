@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": {
+      "database": "my-node-vue-firebase-app",
+      "projectId": "my-node-vue-firebase-app",
+      "storageBucket": "my-node-vue-firebase-app.appspot.com"
+    }
+  }
+}

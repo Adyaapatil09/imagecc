@@ -1,0 +1,26 @@
+{
+  "name": "my-node-vue-firebase-app-functions",
+  "version": "1.0.0",
+  "description": "Firebase Functions for the Node.js and Vue 3 application.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^10.0.0",
+    "firebase-functions": "^3.20.0",
+    "cors": "^2.8.5",
+    "multer": "^1.4.2",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.0",
+    "@types/node": "^16.0.0",
+    "@types/express": "^4.17.13"
+  },
+  "engines": {
+    "node": "14"
+  }
+}

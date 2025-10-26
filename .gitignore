@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE/Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build output
+dist/
+build/
+.cache/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# OS specific
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
